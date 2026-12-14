@@ -1,8 +1,10 @@
-
 # Grid-Based Reinforcement Learning Project
 
-## Overview
-This project involves implementing and comparing various reinforcement learning techniques for solving grid-based environments. The goal is to find the optimal policy using different methods such as Value Iteration, Model-Based RL, and Model-Free RL.
+## What this experiment compares
+
+Three approaches to the same kind of grid decision problem: value iteration with a known model, model-based learning, and model-free learning. The code and notebooks make it possible to compare assumptions and behavior rather than treating one result as a general benchmark.
+
+Start with [the scripts](scripts/) for the implementation and [the notebooks](notebooks/) for the exploratory version. Results can depend on the grid, hyperparameters, and sampling.
 
 ## Directory Structure
 The project is organized as follows:
@@ -29,8 +31,8 @@ root
 To set up the environment and install necessary packages, follow these steps:
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/grid-rl-project.git
-   cd grid-rl-project
+   git clone https://github.com/GalHillel/Grid-Based-Reinforcement-Learning-Project.git
+   cd Grid-Based-Reinforcement-Learning-Project
    ```
 2. Create a virtual environment:
    ```bash
